@@ -1,0 +1,59 @@
+body {
+  font-family: 'Arial', sans-serif;
+}
+
+section {
+  padding: 60px 0;
+}
+
+
+footer ul li a:hover {
+  text-decoration: underline;
+  width: fit-content;
+}
+
+footer h5 {
+  margin-bottom: 20px;
+}
+
+footer .form-control {
+  border-radius: 0;
+}
+
+footer .btn {
+  border-radius: 0;
+}
+
+footer i {
+  font-size: 1.5rem;
+}
+
+/* Tablets (iPad) */
+@media (min-width: 768px) and (max-width: 991px) {
+  h1 {
+    font-size: 40px;
+  }
+  h2 {
+    font-size: 34px;
+  }
+}
+
+/* Laptops */
+@media (min-width: 992px) and (max-width: 1199px) {
+  h1 {
+    font-size: 48px;
+  }
+  h2 {
+    font-size: 40px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 767px) {
+  h1 {
+    font-size: 32px;
+  }
+  h2 {
+    font-size: 28px;
+  }
+}
